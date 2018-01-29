@@ -8,7 +8,7 @@ This page imeplements and describes api for activity tracker.
 
 ### Activities
 * [[/activities|activities list]] - (GET) Return list of activities
-* [[/activities/:id|doc/activities/get_single]] - (GET) Return single activity details
+* [[/activities/:id|get activity details]] - (GET) Return single activity details
 * [[/activities/:id|doc/activities/post_single]] - (POST) Create single activity
 * [[/activities/:id|doc/activities/update_single]] - (UPDATE) Update single activity
 * [[/activities/:id/log|doc/activities/post_log]] - (POST) Log data for activity
