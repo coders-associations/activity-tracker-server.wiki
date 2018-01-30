@@ -21,4 +21,22 @@
 <td>Activity color</td>
 </tr>
 <tr>
+<tr>
+<tr>
+<td valign="top"><b>icon(optional)</b></td>
+<td>Activity icon</td>
+</tr>
+<tr>
+<tr>
+<tr>
+<td valign="top"><b>description(optional)</b></td>
+<td>Activity description</td>
+</tr>
+<tr>
+<tr>
+<tr>
+<td valign="top"><b>color(optional)</b></td>
+<td>Activity color</td>
+</tr>
+<tr>
 </table>
