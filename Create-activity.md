@@ -33,10 +33,4 @@
 <td>Activity description</td>
 </tr>
 <tr>
-<tr>
-<tr>
-<td valign="top"><b>color(optional)</b></td>
-<td>Activity color</td>
-</tr>
-<tr>
 </table>
